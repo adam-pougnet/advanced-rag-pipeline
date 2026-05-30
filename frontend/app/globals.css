@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 24% 98%;
+  --foreground: 222 32% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 32% 12%;
+  --primary: 188 76% 28%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 37 92% 56%;
+  --secondary-foreground: 24 30% 10%;
+  --muted: 210 22% 93%;
+  --muted-foreground: 215 16% 42%;
+  --accent: 150 42% 44%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 48%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 22% 86%;
+  --input: 214 22% 86%;
+  --ring: 188 76% 28%;
+}
+
+.dark {
+  --background: 220 18% 10%;
+  --foreground: 210 20% 96%;
+  --card: 220 16% 14%;
+  --card-foreground: 210 20% 96%;
+  --primary: 188 74% 42%;
+  --primary-foreground: 218 24% 9%;
+  --secondary: 38 90% 58%;
+  --secondary-foreground: 24 30% 10%;
+  --muted: 220 14% 19%;
+  --muted-foreground: 215 16% 70%;
+  --accent: 151 44% 44%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 70% 52%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 13% 24%;
+  --input: 220 13% 24%;
+  --ring: 188 74% 42%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+::selection {
+  background: hsl(var(--secondary));
+  color: hsl(var(--secondary-foreground));
+}
